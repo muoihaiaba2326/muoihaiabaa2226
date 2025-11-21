@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kỷ Niệm Ba Năm Cấp Ba</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Màn hình thư mở đầu -->
+    <div class="letter-screen" id="letterScreen">
+        <div>
+            <div class="envelope" id="envelope">
+                <div class="envelope-back"></div>
+                <div class="envelope-flap"></div>
+                <div class="letter">
+                    <h2>🎓 Kỷ Niệm Cấp Ba</h2>
+                    <p>Ba năm tháng cùng nhau, những kỷ niệm đẹp đẽ mãi không phai...</p>
+                    <input type="text" id="nameInput" placeholder="Nhập tên của bạn" style="display:none;">
+                    <button id="enterBtn" style="display:none;">Vào Xem</button>
+                </div>
+            </div>
+            <p class="click-instruction">Nhấp vào phong bì để mở</p>
+        </div>
+    </div>
+
+    <!-- Menu bên trái -->
+    <div class="sidebar">
+        <h1 id="userName">Kỷ Niệm</h1>
+        <a href="#" class="menu-item active" data-section="welcome">Trang Chủ</a>
+        <a href="#" class="menu-item" data-section="grade10">Lớp 10</a>
+        <a href="#" class="menu-item" data-section="grade11">Lớp 11</a>
+        <a href="#" class="menu-item" data-section="grade12">Lớp 12</a>
+        <a href="#" class="menu-item" data-section="videos">Video</a>
+        <a href="#" class="menu-item" data-section="photos">Hình Ảnh</a>
+    </div>
+
+    <!-- Nội dung chính -->
+    <div class="main-content">
+        <!-- Trang chào mừng -->
+        <div class="content-section active" id="welcome">
+            <div class="welcome-section">
+                <h2>🎉 Chào Mừng! 🎉</h2>
+                <p>Cùng nhìn lại những kỷ niệm đẹp nhất của chúng ta</p>
+                <div class="memory-card">
+                    <h3>Ba Năm Tháng Đáng Nhớ</h3>
+                    <p>
+                        Từ những ngày đầu tiên bỡ ngỡ bước vào cổng trường, đến những buổi học căng thẳng chuẩn bị cho kỳ thi,
+                        rồi những giây phút vui vẻ trong các buổi picnic, những trận bóng đá sôi động trên sân trường...
+                        Tất cả đã tạo nên những kỷ niệm không thể nào quên.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Lớp 10 -->
+        <div class="content-section" id="grade10">
+            <div class="memory-card">
+                <h3>📚 Lớp 10 - Những Ngày Đầu Tiên</h3>
+                <p>
+                    Lớp 10 - năm học đầu tiên với biết bao cảm xúc. Những người bạn mới, những thầy cô mới,
+                    và cả một môi trường hoàn toàn khác biệt. Chúng ta còn nhớ ngày khai giảng đầu tiên,
+                    vẻ bỡ ngỡ nhưng cũng đầy háo hức...
+                </p>
+                <div class="gallery">
+                    <div class="gallery-item">Ảnh khai giảng</div>
+                    <div class="gallery-item">Lớp học đầu tiên</div>
+                    <div class="gallery-item">Picnic đầu năm</div>
+                    <div class="gallery-item">Ngày hội thể thao</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Lớp 11 -->
+        <div class="content-section" id="grade11">
+            <div class="memory-card">
+                <h3>🎯 Lớp 11 - Gắn Kết & Trưởng Thành</h3>
+                <p>
+                    Lớp 11 là năm học chúng ta gắn bó với nhau hơn bao giờ hết. Những chuyến đi chơi cuối tuần,
+                    những buổi học nhóm chuẩn bị cho các kỳ thi, và cả những buổi tâm sự đêm khuya.
+                    Tình bạn của chúng ta ngày càng bền chặt...
+                </p>
+                <div class="gallery">
+                    <div class="gallery-item">Chuyến đi Đà Lạt</div>
+                    <div class="gallery-item">Sinh nhật lớp</div>
+                    <div class="gallery-item">Lễ hội văn hóa</div>
+                    <div class="gallery-item">Học nhóm</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Lớp 12 -->
+        <div class="content-section" id="grade12">
+            <div class="memory-card">
+                <h3>🎓 Lớp 12 - Năm Cuối Đáng Nhớ</h3>
+                <p>
+                    Lớp 12 - năm học cuối cùng với biết bao kỷ niệm. Dù áp lực thi cử nặng nề nhưng chúng ta
+                    vẫn luôn bên nhau, cùng nhau vượt qua mọi khó khăn. Những buổi ôn thi cùng nhau,
+                    những lời động viên, và cả những giọt nước mắt trong ngày chia tay...
+                </p>
+                <div class="gallery">
+                    <div class="gallery-item">Ngày bế giảng</div>
+                    <div class="gallery-item">Lễ tốt nghiệp</div>
+                    <div class="gallery-item">Buổi ôn thi cuối</div>
+                    <div class="gallery-item">Ảnh lớp cuối cùng</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Video -->
+        <div class="content-section" id="videos">
+            <div class="memory-card">
+                <h3>🎬 Video Kỷ Niệm</h3>
+                <div class="video-container">Thêm video của bạn vào đây</div>
+                <div class="video-container">Thêm video của bạn vào đây</div>
+                <div class="video-container">Thêm video của bạn vào đây</div>
+            </div>
+        </div>
+
+        <!-- Hình ảnh -->
+        <div class="content-section" id="photos">
+            <div class="memory-card">
+                <h3>📸 Thư Viện Ảnh</h3>
+                <div class="gallery">
+                    <div class="gallery-item">Ảnh 1</div>
+                    <div class="gallery-item">Ảnh 2</div>
+                    <div class="gallery-item">Ảnh 3</div>
+                    <div class="gallery-item">Ảnh 4</div>
+                    <div class="gallery-item">Ảnh 5</div>
+                    <div class="gallery-item">Ảnh 6</div>
+                    <div class="gallery-item">Ảnh 7</div>
+                    <div class="gallery-item">Ảnh 8</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const envelope = document.getElementById('envelope');
+        const letterScreen = document.getElementById('letterScreen');
+        const nameInput = document.getElementById('nameInput');
+        const enterBtn = document.getElementById('enterBtn');
+        const userName = document.getElementById('userName');
+        let envelopeOpened = false;
+
+        // Mở phong bì
+        envelope.addEventListener('click', function() {
+            if (!envelopeOpened) {
+                envelope.classList.add('opened');
+                setTimeout(() => {
+                    nameInput.style.display = 'block';
+                    enterBtn.style.display = 'block';
+                    nameInput.focus();
+                }, 600);
+                envelopeOpened = true;
+            }
+        });
+
+        // Vào trang chính
+        enterBtn.addEventListener('click', function() {
+            const name = nameInput.value.trim();
+            if (name) {
+                userName.textContent = name;
+                letterScreen.classList.add('hidden');
+            } else {
+                alert('Vui lòng nhập tên của bạn!');
+            }
+        });
+
+        // Enter để submit
+        nameInput.addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                enterBtn.click();
+            }
+        });
+
+        // Điều hướng menu
+        const menuItems = document.querySelectorAll('.menu-item');
+        const contentSections = document.querySelectorAll('.content-section');
+
+        menuItems.forEach(item => {
+            item.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                // Xóa active class
+                menuItems.forEach(mi => mi.classList.remove('active'));
+                contentSections.forEach(cs => cs.classList.remove('active'));
+                
+                // Thêm active class
+                this.classList.add('active');
+                const sectionId = this.getAttribute('data-section');
+                document.getElementById(sectionId).classList.add('active');
+            });
+        });
+    </script>
+</body>
+</html>
